@@ -1,7 +1,9 @@
 Welcome to the RX-Java-RX-Android-Tutorial wiki!
 
-# Definition
+# _Introduction_
 
+
+## definition 
 _Observer pattern is used when there is one to many relationship between objects such as if one object is modified, its dependent objects are to be notified automatically and corresponding changes are done to all dependent objects._
 They provide means of subscribing an observer to receive automatic notifications of an observable.
 
