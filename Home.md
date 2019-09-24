@@ -5,9 +5,9 @@ Welcome to the RX-Java-RX-Android-Tutorial wiki!
 _Observer pattern is used when there is one to many relationship between objects such as if one object is modified, its dependent objects are to be notified automatically and corresponding changes are done to all dependent objects._
 They provide means of subscribing an observer to receive automatic notifications of an observable.
 
-_1) _Observable is a class and Observer is an interface.__
- _2) _The Observable class maintains a list of Observers.__
- _3) _When an Observable object is updated, it invokes the update() method of each of its Observers to notify that, it is changed.__
+1. _Observable is a class and Observer is an interface.__
+2.  _The Observable class maintains a list of Observers.__
+3.  _When an Observable object is updated, it invokes the update() method of each of its Observers to notify that, it is changed.__
 
 ###  When to use it:
 
