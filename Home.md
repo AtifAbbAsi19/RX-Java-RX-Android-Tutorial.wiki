@@ -23,3 +23,15 @@ When an object should be able to notify other objects without knowing who object
 
 ## Example 
 One example application where this may be useful is in data binding, let's say you have some UI that edits some data, and you want the UI to react when the data is updated, you can make your data observable, and subscribe your UI components to the data
+
+
+
+
+`    private static void imperativeAddition() {`
+        `int a = 2;`
+        `int b = 3;`
+        `int sum = a + b;`
+        `Log.d("REACTIVE_PROGRAMMING", "" + sum);`
+        `a = 54;`
+        `Log.d("REACTIVE_PROGRAMMING", "" + sum);`
+    `}`
